@@ -96,13 +96,6 @@ footer > p { margin-top: 1rem; } .mail { font: 900 clamp(1.9rem, 9vw, 9rem)/1 Sh
 @media (max-width: 860px) { .piece, .flip { grid-template-columns: 1fr; } .flip .frame { order: 0; } .ai ul { grid-template-columns: 1fr; gap: 1.75rem; } }
 @media (max-width: 600px) { html { scroll-padding-top: 6.5rem; } .top nav { width: calc(100% + 1.2rem); margin: 0 -.6rem; justify-content: space-between; gap: 0; } .top nav a { padding: 0 .6rem; } h1 { font-size: 25vw; line-height: .9; white-space: normal; } h1 span { display: block; } }
 
-/* Pipeline as five solid blocks */
-.run .across { gap: .5rem; }
-.run .across li { min-height: 11rem; padding: 1rem; align-content: end; background: #1f3f5d; border: 0; }
-.run .across li::after { display: none; }
-.run .across li::before { left: 1rem; top: 1rem; border-radius: 0; }
-.run .across .done { background: #dcebf5; color: #12283e; } .run .across .done::before { background: #12283e; border-color: #12283e; color: #dcebf5; }
-.run .across .failed { background: #eef6fb; color: #12283e; } .run .across .failed::before { background: #12283e; border-color: #12283e; color: #eef6fb; }
 /* Smaller projects as big lines of type */
 .rows li { padding: 1.4rem 0; border-top-width: 2px; } .rows h4 { font: 800 clamp(1.7rem, 3vw, 2.6rem)/1 Shoulders, sans-serif; }
 /* Background as one long credits list */
@@ -110,13 +103,23 @@ footer > p { margin-top: 1rem; } .mail { font: 900 clamp(1.9rem, 9vw, 9rem)/1 Sh
 .cols li { display: grid; grid-template-columns: 1.3fr 1fr 1.3fr; gap: .25rem 2.5rem; align-items: baseline; border-top-width: 2px; padding: 1.3rem 0; } .cols h4 { font: 800 clamp(1.7rem, 3vw, 2.6rem)/1 Shoulders, sans-serif; }
 .tools { margin-top: 4rem; color: var(--key); } dl { display: block; } dl div { grid-template-columns: 14rem 1fr; align-items: baseline; border-top-width: 2px; } dt { font: 800 1.7rem/1 Shoulders, sans-serif; } dd { font-size: 1.2rem; }
 @media (max-width: 860px) { .cols li, dl div { grid-template-columns: 1fr; gap: .35rem; } }
-@media (max-width: 600px) { .run .across li { min-height: 0; padding: 1rem 1rem 1rem 4.25rem; } }
 
 /* Palette: navy leads, sky-blue lettering, raspberry and teal bands */
 .first { background: #b02a4d; color: #fff; --focus: #fff; }
 .first .with { color: #fff; }
 .first .button:hover { background: #fff; border-color: #fff; color: #12283e; }
-.run .across .done { background: #dcebf5; }
-.run .across .failed { background: #b02a4d; color: #fff; }
-.run .across .failed::before { background: #fff; border-color: #fff; color: #b02a4d; }
 footer { --hover: #0a6f8a; --on-hover: #fff; }
+
+/* Automation pipeline: light panel, circles and one connecting line, on the first screen */
+.hero-foot { padding: clamp(1.25rem, 2.6vw, 2.5rem) 0 1.75rem; }
+.run { padding: 0 var(--edge); }
+.run-box { background: #eef5fa; color: #17324d; padding: 1.5rem 2rem 1.1rem; --focus: #17324d; --key: #17324d; --on-key: #fff; --hover: #0a6f8a; --on-hover: #fff; --track: #7fa3b8; --on: #0a6f8a; --on-ink: #fff; --stop: #b02a4d; --stop-ink: #fff; }
+.run-box h2 { font: 700 1.6rem/1.15 Instrument, Arial, sans-serif; letter-spacing: -.03em; }
+.run-box > p { margin: .35rem 0 .9rem; max-width: none; font-size: 1.0625rem; }
+.run-box .button { border-radius: .4rem; min-height: 2.9rem; }
+.run-box .stages { margin-top: 1.1rem; }
+.run-box .stages strong { font: 700 1.2rem/1.4 Instrument, Arial, sans-serif; }
+.run-box .stages li { line-height: 1.4; }
+.run-box .result { margin: .6rem 0 0; font-weight: 700; }
+.work { padding-top: 4rem; }
+@media (max-width: 600px) { .run-box { padding: 1.5rem 1.25rem 1rem; } }
