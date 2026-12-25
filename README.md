@@ -1,6 +1,6 @@
 # Portfolio website
 
-Personal portfolio of Naby Laye Camara, aspiring DevOps engineer and MSc Computer Science student.
+Personal portfolio of Naby Camara, aspiring DevOps engineer and MSc Computer Science student.
 
 Live site: https://nlbkc2025-cell.github.io/portofolio-website/
 

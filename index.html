@@ -1,175 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Naby Laye Camara, aspiring DevOps engineer</title>
-  <meta name="description" content="Portfolio of Naby Laye Camara, aspiring DevOps engineer and MSc Computer Science student in Birmingham, UK.">
-  <meta name="theme-color" content="#dcebf5">
-  <meta property="og:title" content="Naby Laye Camara, aspiring DevOps engineer">
-  <meta property="og:description" content="Projects, experience and CV. MSc Computer Science student in Birmingham, UK.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://nlbkc2025-cell.github.io/portofolio-website/">
-  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="script.js?v=2" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naby Camara, aspiring DevOps engineer</title>
+<meta name="description" content="Portfolio of Naby Camara, aspiring DevOps engineer and MSc Computer Science student in Birmingham, UK.">
+<meta property="og:title" content="Naby Camara, aspiring DevOps engineer">
+<meta property="og:description" content="Projects, experience and CV. MSc Computer Science student in Birmingham, UK.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nlbkc2025-cell.github.io/portofolio-website/">
+<meta name="theme-color" content="#12283e">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=5">
+<script src="script.js?v=5" defer></script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-
-  <header class="top">
-    <a class="home" href="#main">Naby Laye Camara</a>
-    <nav aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="hero">
-      <div class="intro">
-        <h1>Naby Laye Camara</h1>
-        <p class="role">Aspiring DevOps engineer and MSc Computer Science student</p>
-        <p>I started in business, then moved into computing. I have hands-on internship experience with deployments, CI/CD, containers and cloud platforms, and I've trained in building AI chatbots and agents.</p>
-        <p>My main tools are Linux, Git, GitLab CI/CD, Docker, AWS, Python and JavaScript. I live in Birmingham, UK, and work in English and French.</p>
-        <p class="actions">
-          <a class="button" href="Naby-Camara-CV.pdf" download>Download CV <span>PDF, 2 pages</span></a>
-          <a class="button second" href="#contact">Contact me</a>
-        </p>
-      </div>
-
-      <div class="path">
-        <h2>My path so far</h2>
-        <p class="key"><span class="k study">Study</span><span class="k work">Work</span></p>
-        <ol class="graph" reversed>
-          <li class="study now"><time>Sep 2026 to now</time><strong>MSc Computer Science</strong><span>University College Birmingham</span></li>
-          <li class="work"><time>Apr to Aug 2026</time><strong>DevOps Engineer Intern</strong><span>YBAN Tech</span></li>
-          <li class="study"><time>Sep 2025 to Mar 2026</time><strong>Postgraduate Certificate in Computing</strong><span>Bournemouth University</span></li>
-          <li class="study"><time>Feb to Aug 2025</time><strong>Pre-Master's in Social Sciences</strong><span>University of Essex International College</span></li>
-          <li class="work"><time>Jul 2024 to Jan 2025</time><strong>Assistant Project Manager</strong><span>BTP InnovaTech</span></li>
-          <li class="work"><time>Jun to Sep 2022</time><strong>Assistant Intern</strong><span>Résidence Kadi Jolie</span></li>
-          <li class="study"><time>Oct 2021 to Aug 2024</time><strong>Bachelor's Degree in Business</strong><span>Syba University, Guinea</span></li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="projects" class="projects">
-      <h2>Projects</h2>
-      <article class="lead">
-        <div>
-          <h3>MGPs-Boutique</h3>
-          <p class="status building">In development</p>
-          <p>An online shop, in French and English, for a store in Conakry, Guinea. Customers order on their phone and pay outside the site, and staff check each payment before delivery.</p>
-          <p>I'm building it with a small team. It covers the catalogue, orders, customer accounts, stock, deliveries and staff roles.</p>
-          <p class="with">Node.js, SQL, Docker, GitHub Actions, GitLab CI</p>
-        </div>
-        <div>
-          <h4 id="pipe">What happens when the code changes</h4>
-          <ol class="pipe" aria-labelledby="pipe">
-            <li><strong>Push</strong><span>A change reaches the main branch on GitHub</span></li>
-            <li><strong>Test</strong><span>148 automated tests run, and a failure stops the pipeline</span></li>
-            <li><strong>Build</strong><span>The app is packaged as a Docker image</span></li>
-            <li class="next"><strong>Deploy</strong><span>Prepared for launch: Docker Compose on a Linux server</span></li>
-          </ol>
-        </div>
-      </article>
-
-      <article class="lead">
-        <div>
-          <h3>Géant Marine</h3>
-          <p class="status live">Live</p>
-          <p>A company website I built and deployed for a marine diving and vessel-cleaning business working in Guinea, Guinea-Bissau, Liberia and Sierra Leone.</p>
-          <p>Visitors can read it in French or English, and call or message the company from the first screen.</p>
-          <p class="with">Hosted on Netlify</p>
-          <p><a class="button second" href="https://www.geantmarine.com">Visit geantmarine.com</a></p>
-        </div>
-        <img src="images/geant-marine.webp" width="1264" height="776" loading="lazy" alt="Géant Marine home page, with the heading Marine diving and vessel cleaning over a photo of a ship, and buttons to call or use WhatsApp">
-      </article>
-
-      <h3 class="more">More projects</h3>
-      <div class="others">
-        <article>
-          <h4>Local AI</h4>
-          <p class="status proto">Personal project</p>
-          <p>An AI I built that runs on a local computer instead of in the cloud.</p>
-        </article>
-        <article>
-          <h4>Environmental Health Assistant</h4>
-          <p class="status proto">Prototype</p>
-          <p>Turns live weather and air quality for Paris into plain advice, with short forecasts and voice playback.</p>
-          <p class="with">JavaScript, HTML, CSS, APIs</p>
-          <p><a href="https://github.com/nlbkc2025-cell/Personal-healtcare-assis">Read the Health Assistant notes on GitHub</a></p>
-        </article>
-        <article>
-          <h4>Hotel reservation website</h4>
-          <p class="status proto">Prototype</p>
-          <p>Made for people with limited digital skills, with simple room pages and a reservation form.</p>
-          <p class="with">JavaScript, HTML, CSS</p>
-        </article>
-        <article>
-          <h4>LawBRIDGE</h4>
-          <p class="status proto">Concept</p>
-          <p>A multilingual AI service to help migrants and underserved communities find basic legal information.</p>
-          <p class="with">Concept design, user research</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="split">
-      <h2>Experience</h2>
-      <div>
-        <article>
-          <h3>DevOps Engineer Intern, YBAN Tech</h3>
-          <p class="when">April to August 2026</p>
-          <ul>
-            <li>Assisted with application deployments and cloud environments.</li>
-            <li>Supported CI/CD, containerisation and version control with GitLab and Docker.</li>
-            <li>Worked with developers on deployment processes and development environments.</li>
-          </ul>
-        </article>
-        <article>
-          <h3>Assistant Project Manager, BTP InnovaTech</h3>
-          <p class="when">July 2024 to January 2025</p>
-          <ul>
-            <li>Supported internal communication, contract coordination and administration.</li>
-            <li>Contributed to the company website design with Figma, HTML and CSS.</li>
-          </ul>
-        </article>
-        <article>
-          <h3>Assistant Intern, Résidence Kadi Jolie</h3>
-          <p class="when">June to September 2022</p>
-          <ul><li>Assisted with guest service, reservations and daily administration.</li></ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="split">
-      <h2>Skills</h2>
-      <dl class="skills">
-        <div><dt>CI/CD and version control</dt><dd>Git, GitHub Actions, GitLab CI, Jenkins</dd></div>
-        <div><dt>Containers and infrastructure</dt><dd>Docker, Terraform, Linux</dd></div>
-        <div><dt>Cloud</dt><dd>AWS, DigitalOcean, Vercel, Netlify</dd></div>
-        <div><dt>Monitoring and code quality</dt><dd>Grafana, SonarQube</dd></div>
-        <div><dt>Programming and web</dt><dd>Python, JavaScript, Node.js, SQL, HTML, CSS, API integration, Figma</dd></div>
-        <div><dt>AI</dt><dd>RAG chatbots, AI agents for automation, running AI locally</dd></div>
-        <div><dt>Certifications and training</dt><dd>AWS Cloud Practitioner training, AWS AI Practitioner training, Cyber Security Training (Bournemouth University), First Aid at Work</dd></div>
-        <div><dt>Languages</dt><dd>English and French (fluent), Spanish (basic)</dd></div>
-      </dl>
-    </section>
-  </main>
-
-  <footer id="contact">
-    <h2>Contact</h2>
-    <p>Email is the best way to reach me, in English or French.</p>
-    <p class="mail"><a href="mailto:nlbkc2025@gmail.com">nlbkc2025@gmail.com</a></p>
-    <p class="actions">
-      <button class="button" id="copy" type="button" hidden>Copy email address</button>
-      <a class="button second" href="https://www.linkedin.com/in/naby-camara-50b6bb210/">LinkedIn profile</a>
-      <a class="button second" href="https://github.com/nlbkc2025-cell">GitHub profile</a>
-    </p>
-    <p id="copied" role="status"></p>
-  </footer>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="home" href="#main">Naby Camara</a><nav aria-label="Main"><a href="#work">Work</a><a href="#ai">AI</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></header><main id="main"><section class="hero"><h1><span>NABY</span> <span>CAMARA</span></h1><div class="hero-foot"><p class="role">Aspiring DevOps engineer and MSc Computer Science student in Birmingham, UK. I take code from laptop to live.</p><p class="actions"><a class="button" href="#work">See my work</a><a class="button line" href="Naby-Camara-CV.pdf" download>Download CV (PDF)</a></p></div></section><section class="run" aria-labelledby="rt"><div class="run-box"><h2 id="rt">Try a release yourself</h2><p>This simulates the pipeline behind MGPs-Boutique, one of my projects. Every change is tested before release and watched after it.</p>
+<p class="actions" id="controls" hidden><button class="button" id="good" type="button">Release a change</button><button class="button line" id="bad" type="button">Release a bug</button></p>
+<ol class="stages across" id="stages"><li><strong>Push</strong><span>New code reaches GitHub</span></li><li><strong>Test</strong><span>148 automated tests run</span></li><li><strong>Build</strong><span>Docker packages the app</span></li><li><strong>Release</strong><span>Visitors get the new version</span></li><li><strong>Monitor</strong><span>Health checks watch the app</span></li></ol>
+<p class="result" id="result" role="status"></p></div></section>
+<section id="work" class="work"><h2 id="wt">Work</h2>
+<article class="piece first"><div class="frame"><img src="images/geant-marine.webp" width="1264" height="776" alt="Géant Marine home page: the heading Marine diving and vessel cleaning over a photo of a ship, with call and WhatsApp buttons"></div>
+<div><h3>Géant Marine</h3><p class="status live">Live now</p><p>The company website I built and deployed for a marine diving and vessel-cleaning business. It works in French and English, and customers can call or message from the first screen.</p><p class="with">Hosted on Netlify</p><p class="actions"><a class="button line" href="https://www.geantmarine.com">Visit geantmarine.com</a></p></div></article>
+<article class="piece flip"><div class="frame"><div class="pair"><img src="images/mgps-desktop.webp" width="1280" height="760" alt="MGPs-Boutique home page on a computer, with search, basket and product categories"><img class="phone" src="images/mgps-phone.webp" width="520" height="1045" alt="The same shop on a phone"></div></div>
+<div><h3>MGPs-Boutique</h3><p class="status building">In development</p><p>An online shop for a store in Conakry, Guinea, that I'm building with a small team. It handles orders, stock, deliveries and payment checks, in French and English.</p><p class="with">Node.js, SQL, Docker, GitHub Actions, GitLab CI</p></div></article>
+<div class="more"><h3 class="also">Also built or designed</h3><ul class="rows">
+<li><h4><a href="https://github.com/nlbkc2025-cell/Personal-healtcare-assis">Environmental Health Assistant</a></h4><p>Turns live weather and air quality for Paris into plain advice, with voice playback.</p><span>Prototype</span></li>
+<li><h4>Hotel reservation website</h4><p>Simple room pages and a booking form for people with limited digital skills.</p><span>Prototype</span></li>
+<li><h4>LawBRIDGE</h4><p>A multilingual AI service to help migrants find basic legal information.</p><span>Concept</span></li></ul></div></section><section id="ai" class="ai"><h2>I'm learning AI by building with it</h2><ul>
+<li><h3>Local AI</h3><p>I made an AI that runs on a local computer instead of in the cloud.</p></li>
+<li><h3>RAG chatbots</h3><p>I've learned to build chatbots that look things up in documents before they answer.</p></li>
+<li><h3>AI agents</h3><p>I've learned to build agents that automate tasks with several steps.</p></li></ul>
+<p>Training completed: AWS AI Practitioner and AWS Cloud Practitioner.</p></section><section id="background" class="background"><h2>Background</h2><div class="cols"><div><h3>Experience</h3><ol>
+<li><h4>DevOps Engineer Intern</h4><p class="where">YBAN Tech, April to August 2026</p><p>Assisted with deployments and cloud environments, and supported CI/CD, containers and version control with GitLab and Docker.</p></li>
+<li><h4>Assistant Project Manager</h4><p class="where">BTP InnovaTech, July 2024 to January 2025</p><p>Supported communication and contract coordination, and contributed to the website design.</p></li>
+<li><h4>Assistant Intern</h4><p class="where">Résidence Kadi Jolie, June to September 2022</p><p>Assisted with guest service, reservations and administration.</p></li></ol></div>
+<div><h3>Education</h3><ol><li><h4>MSc Computer Science</h4><p class="where">University College Birmingham, September 2026 to now</p></li>
+<li><h4>Postgraduate Certificate in Computing</h4><p class="where">Bournemouth University, September 2025 to March 2026</p></li>
+<li><h4>Pre-Master's in Social Sciences</h4><p class="where">University of Essex International College, February to August 2025</p></li>
+<li><h4>Bachelor's Degree in Business</h4><p class="where">Syba University, Guinea, October 2021 to August 2024</p></li></ol></div></div>
+<h3 class="tools">Tools I work with</h3><dl><div><dt>Release</dt><dd>Git, GitHub Actions, GitLab CI, Jenkins</dd></div><div><dt>Run</dt><dd>Docker, Terraform, Linux, AWS, DigitalOcean, Vercel, Netlify</dd></div><div><dt>Monitor and check</dt><dd>Grafana, SonarQube</dd></div><div><dt>Code</dt><dd>Python, JavaScript, Node.js, SQL, HTML, CSS, APIs, Figma</dd></div><div><dt>Speak</dt><dd>English and French (fluent), Spanish (basic)</dd></div><div><dt>Training</dt><dd>Cyber Security (Bournemouth University), First Aid at Work</dd></div></dl></section></main><footer id="contact"><h2>Let's talk</h2><p>Email me in English or French.</p><p class="mail"><a href="mailto:nlbkc2025@gmail.com">nlbkc2025@gmail.com</a></p>
+<p class="actions"><button class="button" id="copy" type="button" hidden>Copy email address</button><a class="button line" href="https://www.linkedin.com/in/naby-camara-50b6bb210/">LinkedIn profile</a><a class="button line" href="https://github.com/nlbkc2025-cell">GitHub profile</a></p><p id="copied" role="status"></p></footer>
 </body>
 </html>
