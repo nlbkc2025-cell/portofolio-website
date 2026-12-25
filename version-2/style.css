@@ -68,7 +68,7 @@ dt { font-weight: 700; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before { animation: none !important; } }
 /* Version B: a dark cinema poster, giant name, projects as full-width scenes */
-:root { color-scheme: dark; --display: Shoulders; --text: Instrument; --ground: #1d0f1f; --ink: #fbeef0; --soft: #cdb4c4; --rule: #54395a; --key: #ff7759; --on-key: #1d0f1f; --hover: #fbeef0; --on-hover: #1d0f1f; --focus: #fbeef0; --round: 0; --track: #8d6c91; --on: #ff7759; --on-ink: #1d0f1f; --stop: #fbeef0; --stop-ink: #1d0f1f; --edge: clamp(1.25rem, 4vw, 4rem); }
+:root { color-scheme: dark; --display: Shoulders; --text: Instrument; --ground: #12283e; --ink: #eef6fb; --soft: #b5cbdb; --rule: #3f5f7c; --key: #dcebf5; --on-key: #12283e; --hover: #eef6fb; --on-hover: #12283e; --focus: #eef6fb; --round: 0; --track: #7d9cb5; --on: #dcebf5; --on-ink: #12283e; --stop: #eef6fb; --stop-ink: #12283e; --edge: clamp(1.25rem, 4vw, 4rem); }
 html { scroll-padding-top: 4rem; }
 .top { position: sticky; top: 0; z-index: 3; background: var(--ground); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: .4rem var(--edge); }
 .home { font: 800 1.5rem/1 Shoulders, sans-serif; text-decoration: none; display: inline-flex; align-items: center; min-height: 2.75rem; }
@@ -83,26 +83,26 @@ h3 { font-size: 2.1rem; font-weight: 800; line-height: 1; }
 .work { padding-top: 3rem; } .work > h2 { padding: 0 var(--edge); }
 .piece { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem 3.5rem; align-items: center; padding: clamp(1.5rem, 4vw, 4rem) var(--edge); margin-top: 2rem; }
 .piece h3 { font-size: clamp(3rem, 5.4vw, 5.2rem); font-weight: 900; line-height: .86; } .piece .status { margin-top: 1.1rem; }
-.first { background: #ff7759; color: #1d0f1f; --focus: #1d0f1f; } .first .with { color: #1d0f1f; }
-.flip { background: #ecd5ff; color: #1d0f1f; margin-top: 0; grid-template-columns: 1fr 2fr; --focus: #1d0f1f; } .flip .frame { order: 2; } .flip .with { color: #4b3651; }
-.first .button:hover, .flip .button:hover { background: #1d0f1f; border-color: #1d0f1f; color: #fff; }
+.first { background: #dcebf5; color: #12283e; --focus: #12283e; } .first .with { color: #12283e; }
+.flip { background: #dcebf5; color: #12283e; margin-top: 0; grid-template-columns: 1fr 2fr; --focus: #12283e; } .flip .frame { order: 2; } .flip .with { color: #3c556d; }
+.first .button:hover, .flip .button:hover { background: #12283e; border-color: #12283e; color: #fff; }
 .also, .rows { margin-inline: var(--edge); } .also { margin-top: 5rem; }
 .run { padding: 6rem var(--edge); } .run-box h2 { font-size: clamp(3rem, 8vw, 7rem); } .run-box > p { margin: 1.25rem 0; max-width: 36rem; font-size: 1.15rem; } .run-box .stages { margin-top: 3rem; } .stages strong { font: 800 2rem/1.1 Shoulders, sans-serif; }
-.ai { background: #a92a56; color: #fff; padding: 5.5rem var(--edge); --focus: #fff; }
+.ai { background: #0a6f8a; color: #fff; padding: 5.5rem var(--edge); --focus: #fff; }
 .ai h2 { max-width: 10em; } .ai ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin: 3rem 0 2.5rem; } .ai li p { margin-top: .6rem; } .ai > p { font-weight: 700; }
 .background { padding: 6rem var(--edge); } .background h2 { margin-bottom: 2.5rem; }
-footer { background: #ff7759; color: #1d0f1f; padding: 5rem var(--edge) 3rem; --focus: #1d0f1f; --key: #1d0f1f; --on-key: #fff; --hover: #fff; --on-hover: #1d0f1f; }
+footer { background: #dcebf5; color: #12283e; padding: 5rem var(--edge) 3rem; --focus: #12283e; --key: #12283e; --on-key: #fff; --hover: #fff; --on-hover: #12283e; }
 footer > p { margin-top: 1rem; } .mail { font: 900 clamp(1.9rem, 9vw, 9rem)/1 Shoulders, sans-serif; } .mail a { text-decoration-thickness: .05em; }
 @media (max-width: 860px) { .piece, .flip { grid-template-columns: 1fr; } .flip .frame { order: 0; } .ai ul { grid-template-columns: 1fr; gap: 1.75rem; } }
 @media (max-width: 600px) { html { scroll-padding-top: 6.5rem; } .top nav { width: calc(100% + 1.2rem); margin: 0 -.6rem; justify-content: space-between; gap: 0; } .top nav a { padding: 0 .6rem; } h1 { font-size: 25vw; line-height: .9; white-space: normal; } h1 span { display: block; } }
 
 /* Pipeline as five solid blocks */
 .run .across { gap: .5rem; }
-.run .across li { min-height: 11rem; padding: 1rem; align-content: end; background: #3a2240; border: 0; }
+.run .across li { min-height: 11rem; padding: 1rem; align-content: end; background: #1f3f5d; border: 0; }
 .run .across li::after { display: none; }
 .run .across li::before { left: 1rem; top: 1rem; border-radius: 0; }
-.run .across .done { background: #ff7759; color: #1d0f1f; } .run .across .done::before { background: #1d0f1f; border-color: #1d0f1f; color: #ff7759; }
-.run .across .failed { background: #fbeef0; color: #1d0f1f; } .run .across .failed::before { background: #1d0f1f; border-color: #1d0f1f; color: #fbeef0; }
+.run .across .done { background: #dcebf5; color: #12283e; } .run .across .done::before { background: #12283e; border-color: #12283e; color: #dcebf5; }
+.run .across .failed { background: #eef6fb; color: #12283e; } .run .across .failed::before { background: #12283e; border-color: #12283e; color: #eef6fb; }
 /* Smaller projects as big lines of type */
 .rows li { padding: 1.4rem 0; border-top-width: 2px; } .rows h4 { font: 800 clamp(1.7rem, 3vw, 2.6rem)/1 Shoulders, sans-serif; }
 /* Background as one long credits list */
@@ -111,3 +111,12 @@ footer > p { margin-top: 1rem; } .mail { font: 900 clamp(1.9rem, 9vw, 9rem)/1 Sh
 .tools { margin-top: 4rem; color: var(--key); } dl { display: block; } dl div { grid-template-columns: 14rem 1fr; align-items: baseline; border-top-width: 2px; } dt { font: 800 1.7rem/1 Shoulders, sans-serif; } dd { font-size: 1.2rem; }
 @media (max-width: 860px) { .cols li, dl div { grid-template-columns: 1fr; gap: .35rem; } }
 @media (max-width: 600px) { .run .across li { min-height: 0; padding: 1rem 1rem 1rem 4.25rem; } }
+
+/* Palette: navy leads, sky-blue lettering, raspberry and teal bands */
+.first { background: #b02a4d; color: #fff; --focus: #fff; }
+.first .with { color: #fff; }
+.first .button:hover { background: #fff; border-color: #fff; color: #12283e; }
+.run .across .done { background: #dcebf5; }
+.run .across .failed { background: #b02a4d; color: #fff; }
+.run .across .failed::before { background: #fff; border-color: #fff; color: #b02a4d; }
+footer { --hover: #0a6f8a; --on-hover: #fff; }
