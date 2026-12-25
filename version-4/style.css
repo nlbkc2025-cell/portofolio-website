@@ -1,7 +1,7 @@
 /* Version 4. Three colours, one job each:
-   navy = text, sky blue = areas, raspberry = things you can click. */
+   navy = text, sky blue = areas, bright blue = things you can click. */
 @font-face { font-family: Figtree; src: url(fonts/figtree.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
-:root { --navy: #17324d; --sky: #dcebf5; --click: #b02a4d; --soft: #48617a; --rule: #bcd3e2; --edge: max(1.25rem, calc((100vw - 70rem) / 2)); }
+:root { --navy: #17324d; --sky: #dcebf5; --click: #1a56db; --soft: #48617a; --rule: #bcd3e2; --edge: max(1.25rem, calc((100vw - 70rem) / 2)); }
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
 body { font: 400 1.125rem/1.55 Figtree, Arial, sans-serif; color: var(--navy); background: #fff; overflow-x: clip; }
