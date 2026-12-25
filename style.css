@@ -96,8 +96,8 @@ ul, ol { padding: 0; }
 .pipe li:last-child { padding-bottom: 0; }
 
 .more { margin-top: 4.5rem; font-size: 1.6rem; }
-.others { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem 3rem; margin-top: 1.5rem; }
-.others p { margin-top: .6rem; }
+.others { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 5rem; margin-top: 1.5rem; }
+.others p { margin-top: .6rem; max-width: 34rem; }
 dl > div { padding: .7rem 0; border-top: 1px solid var(--line); }
 dt { font-weight: 700; }
 dd { margin: 0; }
