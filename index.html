@@ -1,309 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <!-- Basic website settings -->
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Website title -->
-  <title>Naby Camara | Portfolio</title>
-
-  <!-- CSS file -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naby Laye Camara, aspiring DevOps engineer</title>
+  <meta name="description" content="Portfolio of Naby Laye Camara, aspiring DevOps engineer and MSc Computer Science student in Birmingham, UK.">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ================= HEADER / NAVIGATION ================= -->
-  <header>
-    <nav>
-      <h2>Naby Laye Camara</h2>
-
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <header class="top">
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-<!-- ================= HOME / HERO SECTION ================= -->
-<section id="home" class="hero">
-  <h1>Hi, I’m Naby Laye Camara</h1>
-  <h3>Cloud Computing & DevOps Enthusiast</h3>
+  <main id="main">
+    <section class="hero">
+      <div class="intro">
+        <h1>Naby Laye Camara</h1>
+        <p class="role">Aspiring DevOps engineer and MSc Computer Science student</p>
+        <p>I started in business and translation, then moved into computing. I have hands-on internship experience with deployments, CI/CD, containers and cloud platforms.</p>
+        <p>My main tools are Linux, Git, GitLab CI/CD, Docker, AWS, Python and JavaScript. I live in Birmingham, UK, and work in English and French.</p>
+        <p class="actions">
+          <a class="button" href="Naby-Camara-CV.pdf" download>Download CV</a>
+          <a href="https://github.com/nlbkc2025-cell">GitHub</a>
+          <a href="https://www.linkedin.com/in/naby-camara-50b6bb210/">LinkedIn</a>
+        </p>
+      </div>
 
-  <p>
-    I am a Computing professional with a Postgraduate Certificate in Computing
-    and a strong interest in cloud engineering, DevOps, software deployment,
-    and digital innovation.
-  </p>
+      <div class="path">
+        <h2>My path so far</h2>
+        <p class="key"><span class="k study">Study</span><span class="k work">Work</span></p>
+        <ol class="graph" reversed>
+          <li class="study now"><time>Sep 2026 to now</time><strong>MSc Computer Science</strong><span>University College Birmingham</span></li>
+          <li class="work"><time>Apr to Aug 2026</time><strong>DevOps Engineer Intern</strong><span>Dev.Gui-Tech</span></li>
+          <li class="study"><time>Sep 2025 to Mar 2026</time><strong>Postgraduate Certificate in Computing</strong><span>Bournemouth University</span></li>
+          <li class="study"><time>Feb to Aug 2025</time><strong>Pre-Master's in Social Sciences</strong><span>University of Essex International College</span></li>
+          <li class="work"><time>Jul 2024 to Jan 2025</time><strong>Assistant Project Manager</strong><span>BTP InnovaTech</span></li>
+          <li class="work"><time>Jun to Sep 2022</time><strong>Assistant Intern</strong><span>Résidence Kadi Jolie</span></li>
+          <li class="study"><time>Oct 2021 to Aug 2024</time><strong>Bachelor's in Business and Translation</strong><span>Syba University, Guinea</span></li>
+        </ol>
+      </div>
+    </section>
 
-  <div class="hero-buttons">
-    <a href="Naby-CV-New.pdf" class="btn" download>Download My CV</a>
-    <a href="#projects" class="btn">View My Projects</a>
-  </div>
-</section>
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <article class="lead">
+        <div>
+          <h3>Environmental Health Assistant</h3>
+          <p>A web prototype that reads live weather and air quality for Paris and turns the numbers into plain advice about going outside.</p>
+          <p><a href="https://github.com/nlbkc2025-cell/Personal-healtcare-assis">Read how it works on GitHub</a></p>
+        </div>
+        <dl>
+          <div><dt>Live data</dt><dd>Temperature, humidity, wind and PM2.5, with a refresh button</dd></div>
+          <div><dt>Forecast</dt><dd>Advice for the next 2 or 4 hours</dd></div>
+          <div><dt>Voice</dt><dd>Reads the advice aloud in the browser</dd></div>
+          <div><dt>When a request fails</dt><dd>Shows an error and offers a retry</dd></div>
+          <div><dt>Built with</dt><dd>JavaScript, HTML, CSS, weather and air-quality APIs</dd></div>
+        </dl>
+      </article>
+      <div class="others">
+        <article>
+          <h3>Hotel reservation website</h3>
+          <p>A prototype for people with limited digital skills, with simple room pages, a reservation form and a concept for the admin side.</p>
+          <p class="with">JavaScript, HTML, CSS</p>
+        </article>
+        <article>
+          <h3>LawBRIDGE</h3>
+          <p>A concept for a multilingual AI service that helps migrants and underserved communities find basic legal information.</p>
+          <p class="with">Concept and user research, not yet built</p>
+        </article>
+      </div>
+    </section>
 
+    <section id="experience" class="split">
+      <h2>Experience</h2>
+      <div>
+        <article>
+          <h3>DevOps Engineer Intern, Dev.Gui-Tech</h3>
+          <p class="when">April to August 2026</p>
+          <ul>
+            <li>Assisted with application deployments and cloud environments.</li>
+            <li>Supported CI/CD, containerisation and version control with GitLab and Docker.</li>
+            <li>Worked with developers on deployment processes and development environments.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Assistant Project Manager, BTP InnovaTech</h3>
+          <p class="when">July 2024 to January 2025</p>
+          <ul>
+            <li>Supported internal communication, contract coordination and administration.</li>
+            <li>Contributed to the company website design with Figma, HTML and CSS.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Assistant Intern, Résidence Kadi Jolie</h3>
+          <p class="when">June to September 2022</p>
+          <ul><li>Assisted with guest service, reservations and daily administration.</li></ul>
+        </article>
+      </div>
+    </section>
 
-<!-- ================= ABOUT SECTION ================= -->
-<section id="about">
-  <h2>About Me</h2>
+    <section id="skills" class="split">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>CI/CD and version control</dt><dd>Git, GitHub, GitLab CI, Jenkins</dd></div>
+        <div><dt>Containers and infrastructure</dt><dd>Docker, Terraform, Linux</dd></div>
+        <div><dt>Cloud</dt><dd>AWS, DigitalOcean, Vercel</dd></div>
+        <div><dt>Monitoring and code quality</dt><dd>Grafana, SonarQube</dd></div>
+        <div><dt>Programming and web</dt><dd>Python, JavaScript, SQL, HTML, CSS, API integration, Figma</dd></div>
+        <div><dt>Certifications and training</dt><dd>AWS Cloud Practitioner, Cyber Security Training (Bournemouth University), First Aid at Work</dd></div>
+        <div><dt>Languages</dt><dd>English and French (fluent), Spanish (basic)</dd></div>
+      </dl>
+    </section>
+  </main>
 
-  <p>
-    I have a background in business and translation and have developed my
-    technical skills through postgraduate computing studies and practical
-    digital projects. My interests include cloud computing, DevOps,
-    software deployment, automation, web development, and digital transformation.
-  </p>
-
-  <p>
-    I enjoy using technology to solve real-world problems and developing
-    reliable, user-focused digital solutions. I am particularly interested
-    in cloud engineering and DevOps.
-  </p>
-</section>
-
-
-<!-- ================= EDUCATION SECTION ================= -->
-<section id="education">
-  <h2>Academic Background</h2>
-
-  <div class="info-card">
-    <h3>MSc Computer Science</h3>
-    <p><strong>Institution:</strong> University College Birmingham</p>
-    <p><strong>Period:</strong> September 2026 - Present</p>
-    <p>
-      Developing advanced knowledge in computer science, software development,
-      computing technologies, and digital systems.
-    </p>
-  </div>
-
-  <div class="info-card">
-    <h3>Postgraduate Certificate in Computing</h3>
-    <p><strong>Institution:</strong> Bournemouth University</p>
-    <p><strong>Period:</strong> September 2025 - March 2026</p>
-    <p>
-      Studied cloud computing, programming, prototyping, human-computer
-      interaction, and digital systems.
-    </p>
-  </div>
-
-  <div class="info-card">
-    <h3>Pre-Master's in Social Sciences</h3>
-    <p><strong>Institution:</strong> University of Essex International College</p>
-    <p><strong>Period:</strong> February 2025 - August 2025</p>
-  </div>
-
-  <div class="info-card">
-    <h3>Bachelor's Degree in Business and Translation</h3>
-    <p><strong>Institution:</strong> Syba University, Guinea</p>
-    <p><strong>Period:</strong> October 2021 - August 2024</p>
-    <p>
-      Developed strong communication, business analysis, research,
-      problem-solving, and business operation skills.
-    </p>
-  </div>
-</section>
-
-
-<!-- ================= SKILLS SECTION ================= -->
-<section id="skills">
-  <h2>Technical Skills</h2>
-
-  <div class="skills-container">
-
-    <div class="skill-card">
-      <h3>Programming & Web</h3>
-      <p>
-        Python, JavaScript, HTML, CSS, SQL, API Integration
-      </p>
-    </div>
-
-    <div class="skill-card">
-      <h3>Cloud & Infrastructure</h3>
-      <p>
-        AWS, Azure, DigitalOcean, Cloud Infrastructure,
-        Networking, Virtualisation
-      </p>
-    </div>
-
-    <div class="skill-card">
-      <h3>DevOps & Automation</h3>
-      <p>
-        Git, GitLab, CI/CD, Docker, Terraform, Jenkins,
-        Ansible, SonarQube, Grafana, Prometheus
-      </p>
-    </div>
-
-    <div class="skill-card">
-      <h3>Design & Development Tools</h3>
-      <p>
-        Figma, VS Code, Microsoft Office
-      </p>
-    </div>
-
-    <div class="skill-card">
-      <h3>Soft Skills</h3>
-      <p>
-        Team Collaboration, Problem Solving, Critical Thinking,
-        Adaptability, Communication
-      </p>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ================= EXPERIENCE SECTION ================= -->
-<section id="experience">
-  <h2>Professional Experience</h2>
-
-  <div class="info-card">
-    <h3>Assistant Project Manager - BTp InnovaTech</h3>
-    <p><strong>Period:</strong> January 2024 - Present</p>
-
-    <p>
-      Supported internal communication and contributed to website and
-      interface design using Figma, HTML, and CSS.
-    </p>
-
-    <p>
-      Collaborated with the team on website improvements, content integration,
-      and digital projects while applying problem-solving and technical skills.
-    </p>
-  </div>
-
-  <div class="info-card">
-    <h3>Assistant Intern - Résidence Kadi Jolie</h3>
-    <p><strong>Period:</strong> June 2022 - September 2022</p>
-
-    <p>
-      Assisted with guest services, reservations, and daily administrative
-      tasks while helping ensure a positive customer experience in a
-      hospitality environment.
-    </p>
-  </div>
-</section>
-
-
-<!-- ================= PROJECTS SECTION ================= -->
-<section id="projects">
-  <h2>Selected Projects</h2>
-
-  <p class="section-intro">
-    These projects demonstrate my interest in cloud computing, web development,
-    digital transformation, user-centred design, AI, and problem-solving.
-  </p>
-
-  <div class="project-grid">
-
-    <!-- Project 1 -->
-    <div class="project-card">
-      <h3>Environmental Health Assistant</h3>
-
-      <p>
-        A web-based prototype that uses weather and air-quality data to provide
-        personalised health advice based on temperature, humidity, wind speed,
-        and PM2.5 levels.
-      </p>
-
-      <p>
-        <strong>Skills used:</strong>
-        HTML, CSS, JavaScript, API Integration, UX Design
-      </p>
-
-      <p>
-        <strong>Learning outcome:</strong>
-        Improved my understanding of real-time data, front-end development,
-        API integration, and user-focused digital solutions.
-      </p>
-
-      <p>
-        <strong>Status:</strong>
-        Prototype developed locally.
-      </p>
-    </div>
-
-
-    <!-- Project 2 -->
-    <div class="project-card">
-      <h3>Hotel Reservation Website</h3>
-
-      <p>
-        A user-friendly hotel website designed for customers with limited
-        digital skills. It includes room pages, a reservation form, and an
-        admin-focused management concept.
-      </p>
-
-      <p>
-        <strong>Skills used:</strong>
-        HTML, CSS, JavaScript, Form Design, HCI Principles
-      </p>
-
-      <p>
-        <strong>Learning outcome:</strong>
-        Developed practical experience in interface design, accessibility,
-        user experience, and website structure.
-      </p>
-
-      <p>
-        <strong>Status:</strong>
-        Prototype developed locally.
-      </p>
-    </div>
-
-
-    <!-- Project 3 -->
-    <div class="project-card">
-      <h3>LawBRIDGE AI Legal Support Concept</h3>
-
-      <p>
-        A multilingual AI-powered legal support concept designed to help
-        migrants and underserved communities access basic legal information
-        more easily.
-      </p>
-
-      <p>
-        <strong>Skills used:</strong>
-        AI Concept Design, UX Research, Digital Innovation
-      </p>
-
-      <p>
-        <strong>Learning outcome:</strong>
-        Explored how technology can support social impact, inclusion,
-        and access to justice.
-      </p>
-
-      <p>
-        <strong>Status:</strong>
-        Concept project.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-  <!-- ================= CONTACT SECTION ================= -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-
-    <p><strong>Email:</strong> nlbkc2025@gmail.com</p>
-    <p>
-      <strong>LinkedIn:</strong>
-      <a href="https://www.linkedin.com/in/naby-camara-50b6bb210/" target="_blank">
-        View my LinkedIn profile
-      </a>
-    </p>
-    <p><strong>GitHub:</strong> Add your GitHub link here</p>
-  </section>
-
-
-  <!-- ================= JAVASCRIPT FILE ================= -->
-  <script src="script.js"></script>
-
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p>Email is the best way to reach me.</p>
+    <p class="mail"><a href="mailto:nlbkc2025@gmail.com">nlbkc2025@gmail.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/naby-camara-50b6bb210/">LinkedIn</a> <a href="https://github.com/nlbkc2025-cell">GitHub</a></p>
+  </footer>
 </body>
 </html>

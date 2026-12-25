@@ -1,267 +1,97 @@
-/* ==================================================
-   GLOBAL RESET
-   Removes default browser spacing and sets base font
-================================================== */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, Helvetica, sans-serif;
+@font-face { font-family: Bricolage; src: url(fonts/bricolage.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(fonts/atkinson-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(fonts/atkinson-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  --sky: #dcebf5;
+  --white: #ffffff;
+  --navy: #17324d;
+  --slate: #48617a;
+  --study: #0a6f8a;
+  --work: #c2375a;
+  --line: #b5cddd;
+  --edge: max(1.5rem, calc((100vw - 70rem) / 2));
 }
 
-/* ==================================================
-   BODY
-   Main website background and text settings
-================================================== */
-body {
-  background: #f4f6f8;
-  color: #222;
-  line-height: 1.6;
+*, *::before { margin: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font: 400 1.0625rem/1.6 Atkinson, Verdana, sans-serif; color: var(--navy); background: var(--white); }
+h1, h2, h3, .role, .mail { font-family: Bricolage, Verdana, sans-serif; line-height: 1.1; text-wrap: balance; }
+h2 { font-size: 2rem; font-weight: 700; }
+h3 { font-size: 1.3rem; font-weight: 650; line-height: 1.25; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--work); outline-offset: 3px; }
+ul, ol { padding: 0; }
+
+.skip { position: absolute; left: -99rem; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--white); padding: .5rem 1rem; z-index: 2; }
+
+.top { background: var(--sky); padding: 1.25rem var(--edge); }
+.top nav { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; }
+.top a { padding: .35rem 0; }
+
+.hero { background: var(--sky); padding: 3rem var(--edge) 4.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 5rem; }
+.hero h1 { font-size: clamp(3rem, 7vw, 5.25rem); font-weight: 800; line-height: .95; letter-spacing: -.03em; }
+.role { font-size: 1.4rem; font-weight: 600; margin: 1.5rem 0; }
+.intro p:not(.role) { max-width: 34rem; margin-top: 1rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; padding-top: 1rem; }
+.button { background: var(--navy); color: var(--white); padding: .75rem 1.4rem; text-decoration: none; font-weight: 700; }
+.button:hover { background: var(--study); }
+
+/* The path: two parallel lines, one dot per step */
+.path h2 { font-size: 1.4rem; }
+.key { display: flex; gap: 1.5rem; margin: .5rem 0 1.25rem; }
+.k::before { content: ""; display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; margin: 0 .5rem 0 0; background: currentColor; }
+.k.study { color: var(--study); }
+.k.work { color: var(--work); }
+.graph { list-style: none; }
+.graph li {
+  position: relative; display: grid; padding: 0 0 1.15rem 4.25rem; line-height: 1.4;
+  background: linear-gradient(var(--study), var(--study)) .5rem 0 / 4px 100% no-repeat,
+              linear-gradient(var(--work), var(--work)) 2.25rem 0 / 4px 100% no-repeat;
 }
+.graph li:first-child { background-position: .5rem .6rem, 2.25rem 0; background-size: 4px 100%, 4px 0; }
+.graph li:nth-child(2) { background-position: .5rem 0, 2.25rem .9rem; }
+.graph li:last-child { background-size: 4px .8rem, 4px 0; padding-bottom: 0; }
+.graph li:nth-last-child(2) { background-size: 4px 100%, 4px .8rem; }
+.graph li::before { content: ""; position: absolute; top: 0; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 4px solid var(--sky); }
+.graph .study::before { left: -.125rem; background: var(--study); }
+.graph .work::before { left: 1.625rem; background: var(--work); }
+.graph .now::before { background: var(--white); border-color: var(--study); }
+.graph time { color: var(--slate); font-size: .95rem; }
+.graph span { color: var(--slate); }
 
-/* ==================================================
-   HEADER / NAVIGATION
-================================================== */
-header {
-  background: #111827;
-  color: white;
-  padding: 20px 10%;
+.projects { padding: 5rem var(--edge); }
+.lead { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 5rem; margin-top: 2rem; }
+.lead h3 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); font-weight: 700; line-height: 1.05; }
+.lead p { margin-top: 1rem; max-width: 34rem; }
+dl > div { padding: .7rem 0; border-top: 1px solid var(--line); }
+.lead dl > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+.others { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 5rem; margin-top: 3.5rem; }
+.others p { margin-top: .6rem; max-width: 34rem; }
+.with, .when { color: var(--slate); }
+
+.split { padding: 4rem var(--edge); border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 2.4fr; gap: 1.5rem 3rem; }
+.split article + article { margin-top: 2.25rem; }
+.split ul { padding-left: 1.2rem; margin-top: .5rem; }
+.skills > div { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem; }
+.skills > div:first-child { border-top: 0; padding-top: .3rem; }
+
+footer { background: var(--navy); color: var(--white); padding: 4.5rem var(--edge); }
+footer p { margin-top: .75rem; }
+.mail { font-size: clamp(1.45rem, 5vw, 3rem); font-weight: 700; }
+.links { display: flex; gap: 1.5rem; }
+footer :focus-visible { outline-color: var(--white); }
+
+@media (max-width: 800px) {
+  .hero, .lead, .others, .split { grid-template-columns: 1fr; }
+  .hero { padding-top: 1.5rem; }
+  .projects { padding-block: 3.5rem; }
 }
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 30px;
+@media (max-width: 520px) {
+  .lead dl > div, .skills > div { grid-template-columns: 1fr; gap: 0; }
 }
-
-nav h2 {
-  font-size: 24px;
-  font-weight: 700;
-}
-
-nav ul {
-  display: flex;
-  list-style: none;
-  gap: 25px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  font-weight: 500;
-}
-
-nav a:hover {
-  color: #93c5fd;
-}
-
-/* ==================================================
-   GENERAL SECTION STYLE
-================================================== */
-section {
-  padding: 70px 10%;
-}
-
-section h2 {
-  text-align: center;
-  font-size: 32px;
-  margin-bottom: 25px;
-  color: #111827;
-}
-
-/* ==================================================
-   HERO / HOME SECTION
-================================================== */
-.hero {
-  background: #1f2937;
-  color: white;
-  text-align: center;
-  padding: 100px 10%;
-}
-
-.hero h1 {
-  font-size: 44px;
-  margin-bottom: 15px;
-}
-
-.hero h3 {
-  color: #93c5fd;
-  font-size: 24px;
-  margin-bottom: 25px;
-}
-
-.hero p {
-  max-width: 750px;
-  margin: 0 auto;
-  font-size: 18px;
-}
-
-.hero-buttons {
-  margin-top: 30px;
-}
-
-/* ==================================================
-   BUTTONS
-================================================== */
-.btn {
-  display: inline-block;
-  margin: 10px;
-  background: #2563eb;
-  color: white;
-  padding: 12px 26px;
-  text-decoration: none;
-  border-radius: 8px;
-  font-weight: 600;
-}
-
-.btn:hover {
-  background: #1d4ed8;
-}
-
-/* ==================================================
-   ABOUT SECTION
-================================================== */
-#about p {
-  max-width: 850px;
-  margin: 0 auto;
-  text-align: center;
-  font-size: 18px;
-}
-
-/* ==================================================
-   EDUCATION SECTION
-================================================== */
-#education {
-  background: white;
-}
-
-.info-card {
-  background: #f9fafb;
-  padding: 25px;
-  margin: 20px auto;
-  max-width: 850px;
-  border-radius: 14px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-}
-
-.info-card h3 {
-  color: #2563eb;
-  margin-bottom: 10px;
-}
-
-/* ==================================================
-   SKILLS SECTION
-================================================== */
-.skills-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 24px;
-}
-
-.skill-card {
-  background: white;
-  padding: 25px;
-  border-radius: 14px;
-  text-align: center;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-}
-
-.skill-card h3 {
-  color: #2563eb;
-  margin-bottom: 10px;
-}
-
-/* ==================================================
-   PROJECTS SECTION
-================================================== */
-#projects {
-  background: #1f2937;
-  color: white;
-}
-
-#projects h2 {
-  color: white;
-}
-
-.section-intro {
-  max-width: 850px;
-  margin: 0 auto 35px;
-  text-align: center;
-  font-size: 18px;
-  color: #e5e7eb;
-}
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 26px;
-}
-
-.project-card {
-  background: white;
-  color: #222;
-  padding: 28px;
-  border-radius: 16px;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
-}
-
-.project-card h3 {
-  color: #2563eb;
-  margin-bottom: 15px;
-}
-
-.project-card p {
-  margin-bottom: 12px;
-}
-
-/* ==================================================
-   CONTACT SECTION
-================================================== */
-#contact {
-  background: #111827;
-  color: white;
-  text-align: center;
-}
-
-#contact h2 {
-  color: white;
-}
-
-#contact p {
-  margin: 10px 0;
-  font-size: 17px;
-}
-
-/* ==================================================
-   RESPONSIVE DESIGN
-   Makes the portfolio work on phones and tablets
-================================================== */
-@media (max-width: 768px) {
-  header {
-    padding: 20px;
-  }
-
-  nav {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  nav ul {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .hero h1 {
-    font-size: 34px;
-  }
-
-  .hero h3 {
-    font-size: 20px;
-  }
-
-  section {
-    padding: 55px 7%;
-  }
-}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
