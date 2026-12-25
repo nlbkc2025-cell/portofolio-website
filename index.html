@@ -5,12 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Naby Laye Camara, aspiring DevOps engineer</title>
   <meta name="description" content="Portfolio of Naby Laye Camara, aspiring DevOps engineer and MSc Computer Science student in Birmingham, UK.">
+  <meta name="theme-color" content="#dcebf5">
+  <meta property="og:title" content="Naby Laye Camara, aspiring DevOps engineer">
+  <meta property="og:description" content="Projects, experience and CV. MSc Computer Science student in Birmingham, UK.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nlbkc2025-cell.github.io/portofolio-website/">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="top">
+    <a class="home" href="#main">Naby Laye Camara</a>
     <nav aria-label="Main">
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
@@ -27,9 +35,8 @@
         <p>I started in business, then moved into computing. I have hands-on internship experience with deployments, CI/CD, containers and cloud platforms.</p>
         <p>My main tools are Linux, Git, GitLab CI/CD, Docker, AWS, Python and JavaScript. I live in Birmingham, UK, and work in English and French.</p>
         <p class="actions">
-          <a class="button" href="Naby-Camara-CV.pdf" download>Download CV</a>
-          <a href="https://github.com/nlbkc2025-cell">GitHub</a>
-          <a href="https://www.linkedin.com/in/naby-camara-50b6bb210/">LinkedIn</a>
+          <a class="button" href="Naby-Camara-CV.pdf" download>Download CV <span>PDF, 2 pages</span></a>
+          <a class="button second" href="#contact">Contact me</a>
         </p>
       </div>
 
@@ -53,37 +60,54 @@
       <article class="lead">
         <div>
           <h3>MGPs-Boutique</h3>
+          <p class="status building">In development</p>
           <p>An online shop, in French and English, for a store in Conakry, Guinea. Customers order on their phone and pay outside the site, and staff check each payment before delivery.</p>
-          <p>In development. I'm building it with a small team.</p>
+          <p>I'm building it with a small team. It covers the catalogue, orders, customer accounts, stock, deliveries and staff roles.</p>
+          <p class="with">Node.js, SQL, Docker, GitHub Actions, GitLab CI</p>
         </div>
-        <dl>
-          <div><dt>Shop</dt><dd>Catalogue, basket, orders and customer accounts</dd></div>
-          <div><dt>Back office</dt><dd>Stock, deliveries, payment checks and staff roles</dd></div>
-          <div><dt>Pipeline</dt><dd>148 automated tests and a Docker build on every change to the main branch, with GitHub Actions</dd></div>
-          <div><dt>Hosting plan</dt><dd>Docker Compose on a Linux server, with automatic HTTPS and nightly backups</dd></div>
-          <div><dt>Built with</dt><dd>Node.js, SQL, Docker, GitHub Actions, GitLab CI</dd></div>
-        </dl>
+        <div>
+          <h4 id="pipe">What happens when the code changes</h4>
+          <ol class="pipe" aria-labelledby="pipe">
+            <li><strong>Push</strong><span>A change reaches the main branch on GitHub</span></li>
+            <li><strong>Test</strong><span>148 automated tests run, and a failure stops the pipeline</span></li>
+            <li><strong>Build</strong><span>The app is packaged as a Docker image</span></li>
+            <li class="next"><strong>Deploy</strong><span>Prepared for launch: Docker Compose on a Linux server</span></li>
+          </ol>
+        </div>
       </article>
+
+      <article class="lead">
+        <div>
+          <h3>Géant Marine</h3>
+          <p class="status live">Live</p>
+          <p>A company website I built and deployed for a marine diving and vessel-cleaning business working in Guinea, Guinea-Bissau, Liberia and Sierra Leone.</p>
+          <p>Visitors can read it in French or English, and call or message the company from the first screen.</p>
+          <p class="with">Hosted on Netlify</p>
+          <p><a class="button second" href="https://www.geantmarine.com">Visit geantmarine.com</a></p>
+        </div>
+        <img src="images/geant-marine.webp" width="1264" height="776" loading="lazy" alt="Géant Marine home page, with the heading Marine diving and vessel cleaning over a photo of a ship, and buttons to call or use WhatsApp">
+      </article>
+
+      <h3 class="more">Earlier work</h3>
       <div class="others">
         <article>
-          <h3><a href="https://www.geantmarine.com">Géant Marine</a></h3>
-          <p>The live website I built and deployed for a marine diving and vessel-cleaning company working in Guinea, Guinea-Bissau, Liberia and Sierra Leone.</p>
-          <p class="with">French and English, hosted on Netlify</p>
+          <h4>Environmental Health Assistant</h4>
+          <p class="status proto">Prototype</p>
+          <p>Turns live weather and air quality for Paris into plain advice, with short forecasts and voice playback.</p>
+          <p class="with">JavaScript, HTML, CSS, APIs</p>
+          <p><a href="https://github.com/nlbkc2025-cell/Personal-healtcare-assis">Read the Health Assistant notes on GitHub</a></p>
         </article>
         <article>
-          <h3><a href="https://github.com/nlbkc2025-cell/Personal-healtcare-assis">Environmental Health Assistant</a></h3>
-          <p>A prototype that turns live weather and air quality for Paris into plain advice, with short forecasts and voice playback.</p>
-          <p class="with">JavaScript, HTML, CSS, weather and air-quality APIs</p>
-        </article>
-        <article>
-          <h3>Hotel reservation website</h3>
-          <p>A prototype for people with limited digital skills, with simple room pages, a reservation form and a concept for the admin side.</p>
+          <h4>Hotel reservation website</h4>
+          <p class="status proto">Prototype</p>
+          <p>Made for people with limited digital skills, with simple room pages and a reservation form.</p>
           <p class="with">JavaScript, HTML, CSS</p>
         </article>
         <article>
-          <h3>LawBRIDGE</h3>
-          <p>A concept for a multilingual AI service that helps migrants and underserved communities find basic legal information.</p>
-          <p class="with">Concept and user research, not yet built</p>
+          <h4>LawBRIDGE</h4>
+          <p class="status proto">Concept</p>
+          <p>A multilingual AI service to help migrants and underserved communities find basic legal information.</p>
+          <p class="with">Concept design, user research</p>
         </article>
       </div>
     </section>
@@ -132,9 +156,14 @@
 
   <footer id="contact">
     <h2>Contact</h2>
-    <p>Email is the best way to reach me.</p>
+    <p>Email is the best way to reach me, in English or French.</p>
     <p class="mail"><a href="mailto:nlbkc2025@gmail.com">nlbkc2025@gmail.com</a></p>
-    <p class="links"><a href="https://www.linkedin.com/in/naby-camara-50b6bb210/">LinkedIn</a> <a href="https://github.com/nlbkc2025-cell">GitHub</a></p>
+    <p class="actions">
+      <button class="button" id="copy" type="button" hidden>Copy email address</button>
+      <a class="button second" href="https://www.linkedin.com/in/naby-camara-50b6bb210/">LinkedIn profile</a>
+      <a class="button second" href="https://github.com/nlbkc2025-cell">GitHub profile</a>
+    </p>
+    <p id="copied" role="status"></p>
   </footer>
 </body>
 </html>
